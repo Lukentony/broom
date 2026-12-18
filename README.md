@@ -4,9 +4,7 @@ HomeSync è una PWA che mi ero fatto per gestire le pulizie con la mia compagna.
 Volevo vedere se riuscivo a trasformarla in un'app per cellulare usando l'AI.
 Broom è il risultato.
 
-Funziona senza server: i dati stanno sul telefono e quando siete sulla stessa
-WiFi si sincronizzano da soli. Una volta inquadrato un QR per abbinare i telefoni,
-non ci pensi più.
+Funziona senza server: i dati stanno sul telefono. Il documento si esporta da un telefono e si importa sull'altro, e le due copie si fondono senza perdere niente; il backup invece e' automatico e sopravvive alla disinstallazione. Il QR di abbinamento e la sincronizzazione da soli sulla stessa WiFi non ci sono ancora: sono il prossimo passo.
 
 ## Scarica l'APK
 
